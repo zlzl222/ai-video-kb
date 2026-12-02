@@ -2,7 +2,7 @@
 
 一个用 Obsidian 维护的 AI 短片创作知识库：方法论 → 拉片 → 提示词积木 → 项目拆解 → 跨项目规律。本仓库是它的**文字与数据层**，用于版本备份，也用于让其他 AI 直接读取全部正文。
 
-- **本地库路径**：`~/Documents/AI视频创作知识库`（Obsidian 打开的那个）
+- **本地库路径**：`~/KnowledgeBase/AI视频创作知识库`（`~/Documents/AI视频创作知识库` 是指向它的符号链接，Obsidian 用哪个都行）
 - **规模**：2,738 篇 Markdown、2 份全量镜头/提示词数据（JSONL）、14 份结构化 JSON，本仓库约 381MB
 - **媒体不在仓库里**：图片 4.0GB（76,165 张）、视频 2.7GB（259 个）留在本地磁盘，由 `.gitignore` 排除
 
@@ -52,6 +52,16 @@
 ./sync.sh          # = git add -A && commit && push
 ```
 
+**已经挂了一周一次的自动推送**：macOS launchd 任务 `com.aliang.ai-video-kb.sync`，每周日 21:00 跑一次（机器休眠则唤醒后补跑），日志在 `~/Library/Logs/ai-video-kb-sync.log`。
+
+```bash
+launchctl kickstart -k gui/$(id -u)/com.aliang.ai-video-kb.sync   # 立刻跑一次
+launchctl bootout gui/$(id -u)/com.aliang.ai-video-kb.sync        # 暂停
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.aliang.ai-video-kb.sync.plist  # 恢复
+```
+
+自动任务只做「有改动就提交 + 推送」，不会 force push；一次消失超过 50 个已跟踪文件会主动中止（防误删），确认无误时用 `FORCE=1 ./sync.sh` 强推。
+
 或者手动：
 
 ```bash
@@ -66,7 +76,7 @@ git push
 gh repo clone zlzl222/ai-video-kb
 ```
 
-（私有库，需要已登录 GitHub 账号；媒体需要另行拷贝。）
+（公开库，直接 clone 即可；媒体需要另行拷贝。）
 
 ## 已知限制
 

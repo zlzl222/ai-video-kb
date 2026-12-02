@@ -30,12 +30,21 @@ fi
 msg="${1:-sync: $(date '+%Y-%m-%d %H:%M')}"
 git commit -q -m "$msg"
 
-# 推送失败常见于远程有新提交，rebase 后重试一次
-if ! git push -q origin HEAD 2>/tmp/kb-sync-push.err; then
-  echo "推送失败，尝试 rebase 后重试……"
-  git pull --rebase --autostash -q origin main
-  git push -q origin HEAD
-fi
-rm -f /tmp/kb-sync-push.err
+# ── 推送（网络不稳时重试 3 次，必要时 rebase）──────────
+err=$(mktemp)
+attempt=1
+until git push -q origin HEAD 2>"$err"; do
+  if [ "$attempt" -ge 3 ]; then
+    echo "推送失败，已重试 3 次：" >&2
+    cat "$err" >&2
+    rm -f "$err"
+    exit 1
+  fi
+  echo "推送失败，${attempt}/3 次重试……" >&2
+  sleep $((attempt * 10))
+  git pull --rebase --autostash -q origin main 2>/dev/null || true
+  attempt=$((attempt + 1))
+done
+rm -f "$err"
 
 echo "已同步：$msg"

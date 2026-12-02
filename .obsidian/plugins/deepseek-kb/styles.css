@@ -1,0 +1,423 @@
+/* ============ DeepSeek 知识库面板 ============ */
+
+.deepseek-kb-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+
+.deepseek-kb-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px 4px;
+  gap: 6px;
+}
+
+.deepseek-kb-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: var(--font-ui-small);
+  color: var(--text-normal);
+}
+
+.deepseek-kb-titleicon {
+  display: inline-flex;
+  color: var(--interactive-accent);
+}
+
+.deepseek-kb-headactions {
+  display: flex;
+  gap: 2px;
+}
+
+.deepseek-kb-kbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px 10px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  align-items: center;
+}
+
+.deepseek-kb-kblabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+  margin-right: 2px;
+}
+
+.deepseek-kb-kbhint {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.deepseek-kb-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--background-modifier-border);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  cursor: pointer;
+  box-shadow: none;
+  height: auto;
+  line-height: 1.5;
+}
+
+.deepseek-kb-chip:hover {
+  border-color: var(--interactive-accent);
+  color: var(--text-normal);
+}
+
+.deepseek-kb-chip.is-on {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.deepseek-kb-chipbadge {
+  opacity: 0.7;
+  font-size: 9px;
+}
+
+.deepseek-kb-chipall {
+  border-style: dashed;
+}
+
+.deepseek-kb-controls {
+  display: flex;
+  gap: 6px;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.deepseek-kb-controls select {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--font-ui-smaller);
+  height: 26px;
+  padding: 0 6px;
+}
+
+.deepseek-kb-model {
+  flex: 1.4;
+}
+
+.deepseek-kb-msgs {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  user-select: text;
+}
+
+.deepseek-kb-empty {
+  margin: auto;
+  text-align: center;
+  color: var(--text-muted);
+  padding: 20px;
+}
+
+.deepseek-kb-empty-title {
+  font-size: var(--font-ui-medium);
+  color: var(--text-normal);
+  margin-bottom: 6px;
+}
+
+.deepseek-kb-empty-hint {
+  font-size: var(--font-ui-smaller);
+  line-height: 1.6;
+}
+
+.deepseek-kb-turn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.deepseek-kb-role {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+}
+
+.deepseek-kb-user .deepseek-kb-body {
+  background: var(--background-secondary);
+  border-radius: var(--radius-s);
+  padding: 8px 10px;
+  border-left: 2px solid var(--interactive-accent);
+}
+
+.deepseek-kb-usertext {
+  white-space: pre-wrap;
+  font-size: var(--font-ui-small);
+  color: var(--text-normal);
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.deepseek-kb-assistant .deepseek-kb-body {
+  font-size: var(--font-ui-small);
+  line-height: 1.65;
+}
+
+.deepseek-kb-md > :first-child {
+  margin-top: 0;
+}
+
+.deepseek-kb-md h1,
+.deepseek-kb-md h2,
+.deepseek-kb-md h3 {
+  margin: 0.9em 0 0.4em;
+  font-size: 1.05em;
+}
+
+.deepseek-kb-md table {
+  font-size: var(--font-ui-smaller);
+}
+
+.deepseek-kb-streaming {
+  white-space: pre-wrap;
+  font-size: var(--font-ui-small);
+  line-height: 1.65;
+  color: var(--text-normal);
+}
+
+.deepseek-kb-cursor {
+  display: inline-block;
+  animation: deepseek-kb-blink 1s steps(2, start) infinite;
+  color: var(--interactive-accent);
+}
+
+@keyframes deepseek-kb-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.deepseek-kb-reasoning {
+  margin: 4px 0 8px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  border-left: 2px solid var(--background-modifier-border);
+  padding-left: 8px;
+}
+
+.deepseek-kb-reasoning-body {
+  white-space: pre-wrap;
+  max-height: 180px;
+  overflow-y: auto;
+  opacity: 0.8;
+}
+
+.deepseek-kb-error {
+  color: var(--text-error);
+  font-size: var(--font-ui-smaller);
+  background: var(--background-modifier-error);
+  padding: 6px 8px;
+  border-radius: var(--radius-s);
+  white-space: pre-wrap;
+}
+
+.deepseek-kb-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  padding-top: 2px;
+}
+
+.deepseek-kb-sourceslabel {
+  font-size: 10px;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.deepseek-kb-source {
+  font-size: var(--font-ui-smaller);
+  padding: 1px 6px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-muted);
+  cursor: pointer;
+  height: auto;
+  line-height: 1.5;
+  box-shadow: none;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.deepseek-kb-source:hover {
+  color: var(--text-normal);
+  border-color: var(--interactive-accent);
+}
+
+.deepseek-kb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 4px;
+}
+
+.deepseek-kb-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-ui-smaller);
+  padding: 2px 8px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--background-modifier-border);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  height: auto;
+  box-shadow: none;
+}
+
+.deepseek-kb-action:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+.deepseek-kb-actionicon {
+  display: inline-flex;
+}
+
+.deepseek-kb-actionicon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.deepseek-kb-composer {
+  border-top: 1px solid var(--background-modifier-border);
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--background-primary);
+}
+
+.deepseek-kb-input {
+  width: 100%;
+  resize: none;
+  font-size: var(--font-ui-small);
+  line-height: 1.5;
+  min-height: 60px;
+  max-height: 200px;
+  padding: 6px 8px;
+  border-radius: var(--radius-s);
+}
+
+.deepseek-kb-sendbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.deepseek-kb-statusline {
+  flex: 1;
+  font-size: 10px;
+  color: var(--text-faint);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.deepseek-kb-send,
+.deepseek-kb-stop {
+  height: 26px;
+  padding: 0 12px;
+  font-size: var(--font-ui-smaller);
+}
+
+.deepseek-kb-status {
+  cursor: pointer;
+}
+
+/* ============ 弹窗 ============ */
+
+.deepseek-kb-modalinput,
+.deepseek-kb-modaltext {
+  width: 100%;
+  margin: 4px 0 10px;
+  font-size: var(--font-ui-small);
+}
+
+.deepseek-kb-modaldesc {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin-top: -4px;
+}
+
+.deepseek-kb-progressbar {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  padding: 4px 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.deepseek-kb-progresslog {
+  max-height: 46vh;
+  overflow: auto;
+  font-size: var(--font-ui-smaller);
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: var(--background-secondary);
+  padding: 8px;
+  border-radius: var(--radius-s);
+}
+
+/* ============ 设置页 ============ */
+
+.deepseek-kb-settings .deepseek-kb-kbcard {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 4px 12px 8px;
+  margin: 8px 0 14px;
+  background: var(--background-secondary);
+}
+
+.deepseek-kb-kbhead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: var(--font-ui-small);
+}
+
+.deepseek-kb-kbname {
+  font-weight: 600;
+}
+
+.deepseek-kb-kbscope {
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+}
+
+.deepseek-kb-settings .setting-item {
+  border-top: none;
+}
+
+.deepseek-kb-settings .deepseek-kb-about {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  line-height: 1.7;
+}

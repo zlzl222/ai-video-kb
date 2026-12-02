@@ -1,0 +1,10 @@
+{
+  "id": "deepseek-kb",
+  "name": "DeepSeek 知识库",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "接入 DeepSeek / OpenCode Go，跨 vault 用「链接图 + 关键词」检索知识库，支持改写、拆镜、模板成稿与批量处理。",
+  "author": "DSH",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

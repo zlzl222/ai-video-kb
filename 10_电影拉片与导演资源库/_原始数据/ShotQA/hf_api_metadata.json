@@ -1,0 +1,77 @@
+{
+ "_id": "6863dbef16cb203da5f2c08c",
+ "id": "Vchitect/ShotQA",
+ "author": "Vchitect",
+ "sha": "5043db350ec3804ae6208aa18bde93eb35841509",
+ "lastModified": "2025-09-12T10:52:59.000Z",
+ "private": false,
+ "gated": "auto",
+ "disabled": false,
+ "tags": [
+  "license:cc-by-nc-nd-4.0",
+  "arxiv:2506.21356",
+  "region:us"
+ ],
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tShotBench: Expert-Level Cinematic Understanding in Vision-Language Models\n\t\n\nThis is the official dataset of ShotQA, the first large-scale training dataset designed for comprehensive cinematography understanding. It contains approximately 70k QA pairs, each consisting of an image or video clip, a cinematography-related question, and four multiple-choice options with one correct answer.\n\nPaper: ShotBench: Expert-Level Cinematic Understanding in Vision-Language Models\nProject Page:… See the full description on the dataset page: https://huggingface.co/datasets/Vchitect/ShotQA.",
+ "downloads": 443,
+ "likes": 15,
+ "cardData": {
+  "license": "cc-by-nc-nd-4.0",
+  "extra_gated_prompt": "This dataset is released **for non-commercial research only**.\nPlease complete the form below; incomplete requests will be rejected.\n",
+  "extra_gated_fields": {
+   "Full name": "text",
+   "Affiliation / organisation": "text",
+   "Email": "text",
+   "Intended use": {
+    "type": "select",
+    "options": [
+     "Research",
+     "Education",
+     "Other"
+    ]
+   },
+   "I have read and agree to the terms": "checkbox"
+  },
+  "extra_gated_button_content": "Submit & request access",
+  "configs": [
+   {
+    "config_name": "default",
+    "data_files": [
+     {
+      "split": "sft",
+      "path": "sft.json"
+     },
+     {
+      "split": "grpo",
+      "path": "grpo.json"
+     }
+    ]
+   }
+  ]
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes"
+  },
+  {
+   "rfilename": "README.md"
+  },
+  {
+   "rfilename": "data.tar.gz"
+  },
+  {
+   "rfilename": "grpo.json"
+  },
+  {
+   "rfilename": "meta.jsonl"
+  },
+  {
+   "rfilename": "sft.json"
+  },
+  {
+   "rfilename": "sft_v1.1.json"
+  }
+ ],
+ "createdAt": "2025-07-01T13:00:31.000Z",
+ "usedStorage": 43705011758
+}

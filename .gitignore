@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────
+# AI 视频创作知识库 · 仓库只收录「文字 + 数据层」
+# 媒体（图片/视频/音频）约 6.7GB，留在本地，不入库
+# ─────────────────────────────────────────────
+
+# 媒体文件：体积过大，GitHub 单仓放不下
+*.webp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.heic
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.m4a
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+
+# Obsidian 每次打开都会改的临时状态
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# 临时/备份
+*.tmp
+*.bak
+~$*
+*.zip

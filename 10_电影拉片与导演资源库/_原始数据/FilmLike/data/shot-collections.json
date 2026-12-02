@@ -1,0 +1,118 @@
+{
+  "version": 2,
+  "product": "镜头感集合 — 跨电影浏览；每张图必须肉眼/识图匹配集合定义",
+  "collections": [
+    {
+      "id": "far-world",
+      "nameZh": "远·世界",
+      "nameEn": "World at a distance",
+      "feel": "人很小，环境很大。先看见世界，再看见人。",
+      "mustSee": "人物占画幅很小或几乎是点；地平线/建筑/自然主导"
+    },
+    {
+      "id": "face-close",
+      "nameZh": "贴脸",
+      "nameEn": "Face fills frame",
+      "feel": "脸（或五官）占满注意力，情绪无处可逃。",
+      "mustSee": "单人面部大面积入画；不是全身、不是纯物件"
+    },
+    {
+      "id": "power-up",
+      "nameZh": "仰·抬权",
+      "nameEn": "Looking up",
+      "feel": "镜头在下往上看，主体显得高大、压迫或神性。",
+      "mustSee": "明显仰角：可见更多天花板/天空，人脸或建筑从下仰视"
+    },
+    {
+      "id": "power-down",
+      "nameZh": "俯·压人",
+      "nameEn": "Looking down",
+      "feel": "从上往下看，人变小、变被动、像棋子。",
+      "mustSee": "明显俯角或顶视；地面/头顶信息多"
+    },
+    {
+      "id": "tilt-unease",
+      "nameZh": "歪·失控",
+      "nameEn": "Canted world",
+      "feel": "地平线歪了，世界伦理也歪了。",
+      "mustSee": "整幅画明显倾斜；垂直墙/柱也一起歪"
+    },
+    {
+      "id": "over-shoulder",
+      "nameZh": "过肩",
+      "nameEn": "Over the shoulder",
+      "feel": "前景有人的肩/后脑，对面还有人——对话带着在场压力。",
+      "mustSee": "前景肩背虚/实 + 中景对面人物脸"
+    },
+    {
+      "id": "pair-frame",
+      "nameZh": "双人同框",
+      "nameEn": "Two in one frame",
+      "feel": "两个人一起在画面里，关系一眼读完。",
+      "mustSee": "清晰两位主体，权重都够；不是过肩脏单"
+    },
+    {
+      "id": "back-figure",
+      "nameZh": "背影",
+      "nameEn": "Back to us",
+      "feel": "不给正面脸，用背影写疏离、告别或看向远方。",
+      "mustSee": "主体背对镜头为主；不是侧面大脸"
+    },
+    {
+      "id": "object-detail",
+      "nameZh": "物·细节",
+      "nameEn": "Object detail",
+      "feel": "戏挂在物件上：手、枪、纸、按钮、局部。",
+      "mustSee": "物件或身体局部主导；不是完整环境叙事主景"
+    },
+    {
+      "id": "screen-gaze",
+      "nameZh": "屏·凝视",
+      "nameEn": "Screen / UI gaze",
+      "feel": "手机、电脑、监控、字幕界面占画面——当代监视感。",
+      "mustSee": "屏幕/UI 内容清晰可读或明显是屏幕平面"
+    },
+    {
+      "id": "crowd-mass",
+      "nameZh": "群·势",
+      "nameEn": "Crowd mass",
+      "feel": "人很多，密度本身就是戏。",
+      "mustSee": "三人以上清晰可辨，或人群占主要视觉重量"
+    },
+    {
+      "id": "silhouette",
+      "nameZh": "剪影·轮廓",
+      "nameEn": "Silhouette",
+      "feel": "先认形状，再认五官；光把人剪成符号。",
+      "mustSee": "强逆光/暗轮廓，细节少、外形清楚"
+    },
+    {
+      "id": "frame-box",
+      "nameZh": "框中框",
+      "nameEn": "Frame in frame",
+      "feel": "门、窗、走廊、屏幕外框把人关进第二道画框。",
+      "mustSee": "建筑或装置形成明确内框套住主体"
+    },
+    {
+      "id": "empty-air",
+      "nameZh": "留白·空",
+      "nameEn": "Negative space",
+      "feel": "大块空着，孤独有体积。",
+      "mustSee": "大面积天空/墙/地面留白，人偏小或贴边"
+    },
+    {
+      "id": "body-stance",
+      "nameZh": "全身·站位",
+      "nameEn": "Full body stance",
+      "feel": "从头到脚（或近全身）看见人怎么站、怎么占空间。",
+      "mustSee": "主体全身或牛仔景以上站姿完整可读"
+    },
+    {
+      "id": "talk-mid",
+      "nameZh": "中景·说话",
+      "nameEn": "Talking distance",
+      "feel": "日常对话距离：腰上到胸口，能看表情也能看手。",
+      "mustSee": "约腰上–胸上单人或双人；非大特写非大远景"
+    }
+  ]
+}

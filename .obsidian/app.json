@@ -1,0 +1,10 @@
+{
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "attachmentFolderPath": "./assets",
+  "showUnsupportedFiles": false,
+  "userIgnoreFilters": [
+    "_archive/"
+  ]
+}

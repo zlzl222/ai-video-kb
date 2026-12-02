@@ -1,0 +1,1415 @@
+{
+  "version": 2,
+  "method": "vision-verified",
+  "updatedAt": "2026-07-16T23:31:47.652Z",
+  "note": "Dense vision-verified shot-feel picks across films + Black Mirror S1–S4; S5 video not on disk",
+  "picks": [
+    {
+      "id": "far-01",
+      "collectionId": "far-world",
+      "src": "/media/films/interstellar/f_0020.jpg",
+      "film": "星际穿越",
+      "why": "冰原占满画幅，人极小——环境主导的「远·世界」。"
+    },
+    {
+      "id": "far-02",
+      "collectionId": "far-world",
+      "src": "/media/films/oppenheimer/f_0010.jpg",
+      "film": "奥本海默",
+      "why": "小镇与天空吃掉画面，人物是地理中的小点。"
+    },
+    {
+      "id": "far-03",
+      "collectionId": "far-world",
+      "src": "/media/films/blade-runner-2049/f_0003.jpg",
+      "film": "银翼杀手2049",
+      "why": "废土地面纹理压过个体，尺度碾压。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "face-01",
+      "collectionId": "face-close",
+      "src": "/media/films/blade-runner-2049/cand/c_0160.jpg",
+      "film": "银翼杀手2049",
+      "why": "K 的脸占主体，背景虚化拱顶——贴脸。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "face-02",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/x_jk_3.jpg",
+      "film": "小丑",
+      "why": "侧脸几乎贴满画幅，五官细节清晰。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "face-03",
+      "collectionId": "face-close",
+      "src": "/media/films/shawshank/f_0024.jpg",
+      "film": "肖申克的救赎",
+      "why": "典狱长面部大面积入画。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "face-04",
+      "collectionId": "face-close",
+      "src": "/media/films/dark-knight/cand/c_0030.jpg",
+      "film": "黑暗骑士",
+      "why": "小丑脸部特写主导。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "face-05",
+      "collectionId": "face-close",
+      "src": "/media/films/interstellar/cand/c_0120.jpg",
+      "film": "星际穿越",
+      "why": "Mann 面部大面积，情绪读心。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "face-06",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/cand/c_0020.jpg",
+      "film": "小丑",
+      "why": "极致侧脸特写。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "up-01",
+      "collectionId": "power-up",
+      "src": "/media/films/joker/f_0003.jpg",
+      "film": "小丑",
+      "why": "电梯明显仰拍，镜头在下往上看。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "up-02",
+      "collectionId": "power-up",
+      "src": "/media/films/blade-runner-2049/cand/c_0180.jpg",
+      "film": "银翼杀手2049",
+      "why": "清晰低机位仰视主体（识图确认）。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "up-03",
+      "collectionId": "power-up",
+      "src": "/media/films/shawshank/f_0007.jpg",
+      "film": "肖申克的救赎",
+      "why": "屋顶仰角对人物与天空。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "up-04",
+      "collectionId": "power-up",
+      "src": "/media/films/interstellar/cand/c_0210.jpg",
+      "film": "星际穿越",
+      "why": "航天员在镜头上方，强仰角。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "down-01",
+      "collectionId": "power-down",
+      "src": "/media/black-mirror/bm-s01e03/f_0010.jpg",
+      "film": "黑镜",
+      "why": "客厅正上俯视：人被压在家具几何里。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "tilt-01",
+      "collectionId": "tilt-unease",
+      "src": "/media/films/dark-knight/dutch_true_roll.jpg",
+      "film": "黑暗骑士",
+      "why": "整幅真倾斜，天花板网格一起歪。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "tilt-02",
+      "collectionId": "tilt-unease",
+      "src": "/media/films/interstellar/dutch_roll_ice.jpg",
+      "film": "星际穿越",
+      "why": "真倾斜冰原地平。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "tilt-03",
+      "collectionId": "tilt-unease",
+      "src": "/media/films/oppenheimer/dutch_roll_town.jpg",
+      "film": "奥本海默",
+      "why": "真倾斜小镇垂直线。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "tilt-04",
+      "collectionId": "tilt-unease",
+      "src": "/media/films/blade-runner-2049/dutch_roll_aerial.jpg",
+      "film": "银翼杀手2049",
+      "why": "整画幅倾斜大地。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "ots-01",
+      "collectionId": "over-shoulder",
+      "src": "/media/black-mirror/bm-s03e02/f_0009.jpg",
+      "film": "黑镜",
+      "why": "前景后脑/肩 + 对面完整脸。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "ots-02",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/blade-runner-2049/cand/c_0220.jpg",
+      "film": "银翼杀手2049",
+      "why": "前景背肩 + 对面脸对峙。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "ots-03",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/interstellar/cand/c_0030.jpg",
+      "film": "星际穿越",
+      "why": "经典 OTS 头肩 + 桌前人物。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "ots-04",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/shawshank/cand/c_0060.jpg",
+      "film": "肖申克的救赎",
+      "why": "前景肩 + Andy。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "ots-05",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/oppenheimer/cand/c_0030.jpg",
+      "film": "奥本海默",
+      "why": "前景虚头 + 对面脸。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "pair-01",
+      "collectionId": "pair-frame",
+      "src": "/media/black-mirror/bm-s01e02/f_0029.jpg",
+      "film": "黑镜",
+      "why": "电梯双人同框，权重接近。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "pair-02",
+      "collectionId": "pair-frame",
+      "src": "/media/films/dark-knight/cand/c_0180.jpg",
+      "film": "黑暗骑士",
+      "why": "双人同框对视非 OTS。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "pair-03",
+      "collectionId": "pair-frame",
+      "src": "/media/films/oppenheimer/cand/c_0060.jpg",
+      "film": "奥本海默",
+      "why": "走廊两人同框。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "pair-04",
+      "collectionId": "pair-frame",
+      "src": "/media/films/shawshank/cand/c_0090.jpg",
+      "film": "肖申克的救赎",
+      "why": "两人并排同框。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "back-01",
+      "collectionId": "back-figure",
+      "src": "/media/films/interstellar/f_0025.jpg",
+      "film": "星际穿越",
+      "why": "宇航服完全背对镜头。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "back-02",
+      "collectionId": "back-figure",
+      "src": "/media/films/joker/cand/c_0160.jpg",
+      "film": "小丑",
+      "why": "楼梯完整背影。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "back-03",
+      "collectionId": "back-figure",
+      "src": "/media/films/dark-knight/cand/c_0210.jpg",
+      "film": "黑暗骑士",
+      "why": "蝙蝠侠背影朝向窗外。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "obj-01",
+      "collectionId": "object-detail",
+      "src": "/media/films/blade-runner-2049/cand/c_0020.jpg",
+      "film": "银翼杀手2049",
+      "why": "手与证物袋插入主导。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "obj-02",
+      "collectionId": "object-detail",
+      "src": "/media/films/joker/cand/c_0060.jpg",
+      "film": "小丑",
+      "why": "药瓶玻璃门插入。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "obj-03",
+      "collectionId": "object-detail",
+      "src": "/media/films/joker/f_0019.jpg",
+      "film": "小丑",
+      "why": "桌面设备物件填满前景。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "scr-01",
+      "collectionId": "screen-gaze",
+      "src": "/media/black-mirror/bm-s03e03/f_0004.jpg",
+      "film": "黑镜",
+      "why": "短信 UI 全屏。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "scr-02",
+      "collectionId": "screen-gaze",
+      "src": "/media/films/dark-knight/f_0012.jpg",
+      "film": "黑暗骑士",
+      "why": "监视器 3D UI 是中心。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "scr-03",
+      "collectionId": "screen-gaze",
+      "src": "/media/films/joker/cand/c_0120.jpg",
+      "film": "小丑",
+      "why": "CRT 画面边到边。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "scr-04",
+      "collectionId": "screen-gaze",
+      "src": "/media/films/joker/cand/c_0220.jpg",
+      "film": "小丑",
+      "why": "监视器墙满构图。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "crowd-01",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/shawshank/f_0006.jpg",
+      "film": "肖申克的救赎",
+      "why": "囚犯群体密集填满画幅。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "crowd-02",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/joker/cand/c_0040.jpg",
+      "film": "小丑",
+      "why": "地铁车厢多人。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "crowd-03",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/shawshank/cand/c_0030.jpg",
+      "film": "肖申克的救赎",
+      "why": "食堂多人。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "crowd-04",
+      "collectionId": "crowd-mass",
+      "src": "/media/black-mirror/bm-s01e02/f_0018.jpg",
+      "film": "黑镜",
+      "why": "三人以上群坐同框。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "sil-01",
+      "collectionId": "silhouette",
+      "src": "/media/films/dark-knight/cand/c_0210.jpg",
+      "film": "黑暗骑士",
+      "why": "暗轮廓蝙蝠侠对亮窗（与背影同帧双读：外形剪影）。"
+    },
+    {
+      "id": "sil-02",
+      "collectionId": "silhouette",
+      "src": "/media/films/blade-runner-2049/cand/c_0060.jpg",
+      "film": "银翼杀手2049",
+      "why": "门口逆光人形轮廓。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "box-01",
+      "collectionId": "frame-box",
+      "src": "/media/films/blade-runner-2049/cand/c_0040.jpg",
+      "film": "银翼杀手2049",
+      "why": "窗棂框住室内人。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "box-02",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/cand/c_0080.jpg",
+      "film": "小丑",
+      "why": "走廊门洞第二道画框。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "box-03",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/f_0020.jpg",
+      "film": "小丑",
+      "why": "铁丝网形成前景框，脸被囚在网格里。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "empty-01",
+      "collectionId": "empty-air",
+      "src": "/media/films/joker/cand/c_0100.jpg",
+      "film": "小丑",
+      "why": "大块橙色留白，人贴左边。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "empty-02",
+      "collectionId": "empty-air",
+      "src": "/media/films/robot-dreams/f_0009.jpg",
+      "film": "机器人梦",
+      "why": "海滩天空大面积留白。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "body-01",
+      "collectionId": "body-stance",
+      "src": "/media/films/joker/z_cow_5.jpg",
+      "film": "小丑",
+      "why": "站姿完整可读，牛仔景身体语言。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "body-02",
+      "collectionId": "body-stance",
+      "src": "/media/films/shawshank/cand/c_0150.jpg",
+      "film": "肖申克的救赎",
+      "why": "全身站姿在黑板前。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "body-03",
+      "collectionId": "body-stance",
+      "src": "/media/films/joker/x_jk_9.jpg",
+      "film": "小丑",
+      "why": "全身入画站位。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "talk-01",
+      "collectionId": "talk-mid",
+      "src": "/media/films/joker/f_0005.jpg",
+      "film": "小丑",
+      "why": "腰上胸上对话距离。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "talk-02",
+      "collectionId": "talk-mid",
+      "src": "/media/films/dark-knight/cand/c_0060.jpg",
+      "film": "黑暗骑士",
+      "why": "坐姿中景对话。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "talk-03",
+      "collectionId": "talk-mid",
+      "src": "/media/films/interstellar/cand/c_0090.jpg",
+      "film": "星际穿越",
+      "why": "中景对话姿态。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "talk-04",
+      "collectionId": "talk-mid",
+      "src": "/media/films/joker/f_0025.jpg",
+      "film": "小丑",
+      "why": "室内对话中景。 识图核对后归入本镜头感集合。"
+    },
+    {
+      "id": "down-02",
+      "collectionId": "power-down",
+      "src": "/media/films/interstellar/f_0020.jpg",
+      "film": "星际穿越",
+      "why": "高机位俯视——从上往下看小队（此帧也具远世界感；放进俯·压人是因为俯角极其明确）。"
+    },
+    {
+      "id": "far-04",
+      "collectionId": "far-world",
+      "src": "/media/films/joker/cand/c_0041.jpg",
+      "film": "小丑",
+      "why": "哥谭街景建筑压过行人，尺度上环境先说话。"
+    },
+    {
+      "id": "far-05",
+      "collectionId": "far-world",
+      "src": "/media/films/joker/cand/c_0141.jpg",
+      "film": "小丑",
+      "why": "长走廊透视把人推成点阵，空间吞没个体。"
+    },
+    {
+      "id": "far-06",
+      "collectionId": "far-world",
+      "src": "/media/films/joker/cand/c_0201.jpg",
+      "film": "小丑",
+      "why": "演播厅全景：舞台与观众席吃掉画幅。"
+    },
+    {
+      "id": "far-07",
+      "collectionId": "far-world",
+      "src": "/media/films/interstellar/cand/c_0081.jpg",
+      "film": "星际穿越",
+      "why": "黑洞与星云吞噬画幅，飞船只是小点。"
+    },
+    {
+      "id": "far-08",
+      "collectionId": "far-world",
+      "src": "/media/films/robot-dreams/cand/c_0080.jpg",
+      "film": "机器人梦",
+      "why": "沙漠空白极致，机器人成沙地上的小符号。"
+    },
+    {
+      "id": "far-09",
+      "collectionId": "far-world",
+      "src": "/media/black-mirror/bm-s04e03/cand/c_0020.jpg",
+      "film": "黑镜",
+      "why": "夜景建筑外立面占满画面，窗内人极小。"
+    },
+    {
+      "id": "far-10",
+      "collectionId": "far-world",
+      "src": "/media/films/blade-runner-2049/cand/c_0101.jpg",
+      "film": "银翼杀手2049",
+      "why": "废墟工坊纵深巨大，两人嵌在环境尺度里。"
+    },
+    {
+      "id": "face-07",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/cand/c_0181.jpg",
+      "film": "小丑",
+      "why": "妆面血污特写，五官几乎贴满画幅。"
+    },
+    {
+      "id": "face-08",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/cand/c_0221.jpg",
+      "film": "小丑",
+      "why": "车窗内小丑脸主导注意力，夜色虚化背景。"
+    },
+    {
+      "id": "face-09",
+      "collectionId": "face-close",
+      "src": "/media/films/blade-runner-2049/cand/c_0121.jpg",
+      "film": "银翼杀手2049",
+      "why": "表情崩溃的面部特写，情绪无处可逃。"
+    },
+    {
+      "id": "face-10",
+      "collectionId": "face-close",
+      "src": "/media/films/dark-knight/cand/c_0041.jpg",
+      "film": "黑暗骑士",
+      "why": "小丑化妆脸大面积入画，对峙压迫。"
+    },
+    {
+      "id": "face-11",
+      "collectionId": "face-close",
+      "src": "/media/films/dark-knight/cand/c_0141.jpg",
+      "film": "黑暗骑士",
+      "why": "小丑极度近景，五官与伤痕细节主导。"
+    },
+    {
+      "id": "face-12",
+      "collectionId": "face-close",
+      "src": "/media/films/oppenheimer/cand/c_0101.jpg",
+      "film": "奥本海默",
+      "why": "女角半身脸部特写，眼神占画面中心。"
+    },
+    {
+      "id": "face-13",
+      "collectionId": "face-close",
+      "src": "/media/films/oppenheimer/cand/c_0161.jpg",
+      "film": "奥本海默",
+      "why": "侧脸极近景，轮廓线切掉大半背景。"
+    },
+    {
+      "id": "face-14",
+      "collectionId": "face-close",
+      "src": "/media/films/dark-knight/cand/c_0101.jpg",
+      "film": "黑暗骑士",
+      "why": "蕾切尔持电话面部特写，紧张写在五官。"
+    },
+    {
+      "id": "face-15",
+      "collectionId": "face-close",
+      "src": "/media/films/eeaao/cand/c_0061.jpg",
+      "film": "瞬息全宇宙",
+      "why": "头盔特写贴脸，汗水与眼神可读。"
+    },
+    {
+      "id": "face-16",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s01e02/cand/c_0020.jpg",
+      "film": "黑镜",
+      "why": "男主面部特写，背景虚成屏墙。"
+    },
+    {
+      "id": "face-17",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s03e01/cand/c_0050.jpg",
+      "film": "黑镜",
+      "why": "车内尖叫侧脸大面积，情绪极端。"
+    },
+    {
+      "id": "face-18",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s04e01/cand/c_0060.jpg",
+      "film": "黑镜",
+      "why": "USS Callister 角色面部特写主导。"
+    },
+    {
+      "id": "face-19",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s04e05/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "黑白极近脸贴树皮，五官几乎撑满。"
+    },
+    {
+      "id": "face-20",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s01e01/cand/c_0050.jpg",
+      "film": "黑镜",
+      "why": "女官脸部大面积入画（前景主导）。"
+    },
+    {
+      "id": "up-05",
+      "collectionId": "power-up",
+      "src": "/media/films/interstellar/cand/c_0181.jpg",
+      "film": "星际穿越",
+      "why": "飞船表面低机位仰拍，船体压向镜头。"
+    },
+    {
+      "id": "up-06",
+      "collectionId": "power-up",
+      "src": "/media/films/eeaao/cand/c_0141.jpg",
+      "film": "瞬息全宇宙",
+      "why": "街景明显仰角：人仰望天空，镜头在下。"
+    },
+    {
+      "id": "up-07",
+      "collectionId": "power-up",
+      "src": "/media/black-mirror/bm-s01e02/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "女角微仰看向巨型屏幕，权力在上方。"
+    },
+    {
+      "id": "down-03",
+      "collectionId": "power-down",
+      "src": "/media/films/joker/cand/c_0121.jpg",
+      "film": "小丑",
+      "why": "正上方俯拍床上人，人被压成俯视棋子。"
+    },
+    {
+      "id": "down-04",
+      "collectionId": "power-down",
+      "src": "/media/films/interstellar/cand/c_0041.jpg",
+      "film": "星际穿越",
+      "why": "从高处俯视多层空间，肩后看向下方。"
+    },
+    {
+      "id": "down-05",
+      "collectionId": "power-down",
+      "src": "/media/films/robot-dreams/cand/c_0080.jpg",
+      "film": "机器人梦",
+      "why": "俯视沙漠与平躺机器人，地面纹理压人。"
+    },
+    {
+      "id": "ots-06",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/joker/cand/c_0101.jpg",
+      "film": "小丑",
+      "why": "前景后脑虚焦 + 铁栏后对面小丑脸。"
+    },
+    {
+      "id": "ots-07",
+      "collectionId": "over-shoulder",
+      "src": "/media/black-mirror/bm-s01e01/cand/c_0030.jpg",
+      "film": "黑镜",
+      "why": "经典 OTS：前景后脑 + 对面官员正脸。"
+    },
+    {
+      "id": "ots-08",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/dark-knight/cand/c_0041.jpg",
+      "film": "黑暗骑士",
+      "why": "前景肩背 + 小丑正脸近逼（过肩对峙）。"
+    },
+    {
+      "id": "ots-09",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/interstellar/cand/c_0041.jpg",
+      "film": "星际穿越",
+      "why": "前景后脑引导视线落入下方空间。"
+    },
+    {
+      "id": "pair-05",
+      "collectionId": "pair-frame",
+      "src": "/media/films/blade-runner-2049/cand/c_0101.jpg",
+      "film": "银翼杀手2049",
+      "why": "桌两侧两人同框，权重都清晰可读。"
+    },
+    {
+      "id": "pair-06",
+      "collectionId": "pair-frame",
+      "src": "/media/films/interstellar/cand/c_0141.jpg",
+      "film": "星际穿越",
+      "why": "双人拥抱同框，两张脸都在画面里。"
+    },
+    {
+      "id": "pair-07",
+      "collectionId": "pair-frame",
+      "src": "/media/black-mirror/bm-s03e03/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "车库双人并排行走同框，关系清楚。"
+    },
+    {
+      "id": "pair-08",
+      "collectionId": "pair-frame",
+      "src": "/media/films/joker/cand/c_0141.jpg",
+      "film": "小丑",
+      "why": "长廊前排双人与远处人同框可读。"
+    },
+    {
+      "id": "back-04",
+      "collectionId": "back-figure",
+      "src": "/media/films/joker/cand/c_0021.jpg",
+      "film": "小丑",
+      "why": "更衣室完整赤背朝向镜头，不给正脸。"
+    },
+    {
+      "id": "back-05",
+      "collectionId": "back-figure",
+      "src": "/media/films/shawshank/cand/c_0041.jpg",
+      "film": "肖申克的救赎",
+      "why": "操场中心人物完全背对镜头。"
+    },
+    {
+      "id": "back-06",
+      "collectionId": "back-figure",
+      "src": "/media/black-mirror/bm-s04e01/cand/c_0030.jpg",
+      "film": "黑镜",
+      "why": "黄衣角色完全背影，对向跑开的人。"
+    },
+    {
+      "id": "back-07",
+      "collectionId": "back-figure",
+      "src": "/media/black-mirror/bm-s01e01/cand/c_0050.jpg",
+      "film": "黑镜",
+      "why": "窗前男人完全背影（与前景脸分层）。"
+    },
+    {
+      "id": "back-08",
+      "collectionId": "back-figure",
+      "src": "/media/films/joker/cand/c_0061.jpg",
+      "film": "小丑",
+      "why": "楼梯侧趴身影以背/侧面为主。"
+    },
+    {
+      "id": "obj-04",
+      "collectionId": "object-detail",
+      "src": "/media/films/blade-runner-2049/cand/c_0041.jpg",
+      "film": "银翼杀手2049",
+      "why": "门禁面板锐利前景主导，人只是虚影。"
+    },
+    {
+      "id": "obj-05",
+      "collectionId": "object-detail",
+      "src": "/media/films/blade-runner-2049/cand/c_0021.jpg",
+      "film": "银翼杀手2049",
+      "why": "树根/标本物填满画面，叙事挂在物件。"
+    },
+    {
+      "id": "obj-06",
+      "collectionId": "object-detail",
+      "src": "/media/films/joker/cand/c_0121.jpg",
+      "film": "小丑",
+      "why": "床头枪、烟、报纸等物件细节主导叙事。"
+    },
+    {
+      "id": "scr-05",
+      "collectionId": "screen-gaze",
+      "src": "/media/films/blade-runner-2049/cand/c_0081.jpg",
+      "film": "银翼杀手2049",
+      "why": "DNA 序列 UI 铺满两侧屏幕，界面即画面。"
+    },
+    {
+      "id": "scr-06",
+      "collectionId": "screen-gaze",
+      "src": "/media/black-mirror/bm-s03e01/cand/c_0020.jpg",
+      "film": "黑镜",
+      "why": "社交评分 App 界面全屏可读。"
+    },
+    {
+      "id": "scr-07",
+      "collectionId": "screen-gaze",
+      "src": "/media/black-mirror/bm-s01e02/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "巨型动画屏幕墙是视觉中心。"
+    },
+    {
+      "id": "scr-08",
+      "collectionId": "screen-gaze",
+      "src": "/media/black-mirror/bm-s01e02/cand/c_0070.jpg",
+      "film": "黑镜",
+      "why": "四面屏幕房间，影像界面包围主体。"
+    },
+    {
+      "id": "scr-09",
+      "collectionId": "screen-gaze",
+      "src": "/media/films/joker/cand/c_0201.jpg",
+      "film": "小丑",
+      "why": "演播厅吊挂监视器屏幕成组出现。"
+    },
+    {
+      "id": "scr-10",
+      "collectionId": "screen-gaze",
+      "src": "/media/black-mirror/bm-s03e03/cand/c_0010.jpg",
+      "film": "黑镜",
+      "why": "笔记本屏幕光照脸，凝视数字界面。"
+    },
+    {
+      "id": "crowd-05",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/joker/cand/c_0041.jpg",
+      "film": "小丑",
+      "why": "街头多人过斑马线，人群密度成势。"
+    },
+    {
+      "id": "crowd-06",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/dark-knight/cand/c_0201.jpg",
+      "film": "黑暗骑士",
+      "why": "警察与囚犯多人挤满画幅。"
+    },
+    {
+      "id": "crowd-07",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/shawshank/cand/c_0121.jpg",
+      "film": "肖申克的救赎",
+      "why": "食堂长桌多人围坐，群体重量清晰。"
+    },
+    {
+      "id": "crowd-08",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/oppenheimer/cand/c_0041.jpg",
+      "film": "奥本海默",
+      "why": "实验室多人站成阵列，群体同框。"
+    },
+    {
+      "id": "crowd-09",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/shawshank/cand/c_0041.jpg",
+      "film": "肖申克的救赎",
+      "why": "操场囚犯群像，三人以上清晰可辨。"
+    },
+    {
+      "id": "crowd-10",
+      "collectionId": "crowd-mass",
+      "src": "/media/black-mirror/bm-s01e01/cand/c_0010.jpg",
+      "film": "黑镜",
+      "why": "室内三人以上对峙群像，群体压力清晰可读。"
+    },
+    {
+      "id": "crowd-11",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/joker/cand/c_0141.jpg",
+      "film": "小丑",
+      "why": "走廊至少四人分散占位，群势可读。"
+    },
+    {
+      "id": "sil-03",
+      "collectionId": "silhouette",
+      "src": "/media/films/joker/cand/c_0081.jpg",
+      "film": "小丑",
+      "why": "暗部人形轮廓为主，五官细节被吞。"
+    },
+    {
+      "id": "sil-04",
+      "collectionId": "silhouette",
+      "src": "/media/black-mirror/bm-s03e01/cand/c_0050.jpg",
+      "film": "黑镜",
+      "why": "车内半剪影侧脸，强对比轮廓。"
+    },
+    {
+      "id": "box-04",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/cand/c_0101.jpg",
+      "film": "小丑",
+      "why": "铁栅栏竖条形成前景框，把人关进第二画框。"
+    },
+    {
+      "id": "box-05",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/cand/c_0061.jpg",
+      "film": "小丑",
+      "why": "楼梯结构柱与栏杆框住倒地人。"
+    },
+    {
+      "id": "box-06",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/cand/c_0221.jpg",
+      "film": "小丑",
+      "why": "车窗框把小丑脸关进矩形内框。"
+    },
+    {
+      "id": "box-07",
+      "collectionId": "frame-box",
+      "src": "/media/black-mirror/bm-s04e03/cand/c_0020.jpg",
+      "film": "黑镜",
+      "why": "建筑窗框阵列，窗内人被第二道框套住。"
+    },
+    {
+      "id": "box-08",
+      "collectionId": "frame-box",
+      "src": "/media/black-mirror/bm-s01e02/cand/c_0070.jpg",
+      "film": "黑镜",
+      "why": "屏幕墙与房间结构形成几何内框。"
+    },
+    {
+      "id": "empty-03",
+      "collectionId": "empty-air",
+      "src": "/media/films/joker/cand/c_0161.jpg",
+      "film": "小丑",
+      "why": "客厅大块暗部留白，人贴在画右。"
+    },
+    {
+      "id": "empty-04",
+      "collectionId": "empty-air",
+      "src": "/media/films/interstellar/cand/c_0081.jpg",
+      "film": "星际穿越",
+      "why": "深空大面积负空间，飞船极小。"
+    },
+    {
+      "id": "empty-05",
+      "collectionId": "empty-air",
+      "src": "/media/films/robot-dreams/cand/c_0080.jpg",
+      "film": "机器人梦",
+      "why": "沙地空白占主导，孤独有体积。"
+    },
+    {
+      "id": "empty-06",
+      "collectionId": "empty-air",
+      "src": "/media/films/blade-runner-2049/cand/c_0101.jpg",
+      "film": "银翼杀手2049",
+      "why": "工坊四周大片暗空，中间人与桌。"
+    },
+    {
+      "id": "body-04",
+      "collectionId": "body-stance",
+      "src": "/media/films/joker/cand/c_0021.jpg",
+      "film": "小丑",
+      "why": "坐姿弓背全身可读，肢体语言即戏。"
+    },
+    {
+      "id": "body-05",
+      "collectionId": "body-stance",
+      "src": "/media/black-mirror/bm-s01e02/cand/c_0070.jpg",
+      "film": "黑镜",
+      "why": "站姿完整入画，双手交握可读。"
+    },
+    {
+      "id": "body-06",
+      "collectionId": "body-stance",
+      "src": "/media/films/shawshank/cand/c_0041.jpg",
+      "film": "肖申克的救赎",
+      "why": "操场站立背影全身站位清晰。"
+    },
+    {
+      "id": "body-07",
+      "collectionId": "body-stance",
+      "src": "/media/black-mirror/bm-s04e01/cand/c_0030.jpg",
+      "film": "黑镜",
+      "why": "飞船舱内站立/冲刺身体姿态可读。"
+    },
+    {
+      "id": "talk-05",
+      "collectionId": "talk-mid",
+      "src": "/media/black-mirror/bm-s01e01/cand/c_0030.jpg",
+      "film": "黑镜",
+      "why": "中景对话距离，肩上到脸的谈话景。"
+    },
+    {
+      "id": "talk-06",
+      "collectionId": "talk-mid",
+      "src": "/media/films/dark-knight/cand/c_0101.jpg",
+      "film": "黑暗骑士",
+      "why": "电话中景：胸上到头的对话距离。"
+    },
+    {
+      "id": "talk-07",
+      "collectionId": "talk-mid",
+      "src": "/media/black-mirror/bm-s01e01/cand/c_0010.jpg",
+      "film": "黑镜",
+      "why": "室内中景对话姿态，手势清晰。"
+    },
+    {
+      "id": "talk-08",
+      "collectionId": "talk-mid",
+      "src": "/media/films/blade-runner-2049/cand/c_0101.jpg",
+      "film": "银翼杀手2049",
+      "why": "桌前中景双人对谈距离，谈话姿态完整。"
+    },
+    {
+      "id": "talk-09",
+      "collectionId": "talk-mid",
+      "src": "/media/black-mirror/bm-s03e03/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "行走中景双人谈话距离，姿态关系清楚。"
+    },
+    {
+      "id": "face-21",
+      "collectionId": "face-close",
+      "src": "/media/films/blade-runner-2049/cand/c_0201.jpg",
+      "film": "银翼杀手2049",
+      "why": "Deckard 面部特写压满画幅，暗黄背景衬托。"
+    },
+    {
+      "id": "face-22",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s02e02/cand/c_0030.jpg",
+      "film": "黑镜",
+      "why": "极致贴脸：鼻眼唇几乎撑破画框。"
+    },
+    {
+      "id": "face-23",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s02e01/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "侧脸大面积，草原虚化成背景呼吸。"
+    },
+    {
+      "id": "face-24",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/cand/c_0031.jpg",
+      "film": "小丑",
+      "why": "电梯里女角脸部主导，半身特写清晰。"
+    },
+    {
+      "id": "face-25",
+      "collectionId": "face-close",
+      "src": "/media/films/blade-runner-2049/cand/c_0161.jpg",
+      "film": "银翼杀手2049",
+      "why": "低机位仰视 Deckard 脸与胸口。"
+    },
+    {
+      "id": "up-08",
+      "collectionId": "power-up",
+      "src": "/media/films/blade-runner-2049/cand/c_0161.jpg",
+      "film": "银翼杀手2049",
+      "why": "明显仰角看主体与天花板雕花。"
+    },
+    {
+      "id": "up-09",
+      "collectionId": "power-up",
+      "src": "/media/films/joker/cand/c_0031.jpg",
+      "film": "小丑",
+      "why": "电梯内微仰，人物高于镜头线。"
+    },
+    {
+      "id": "down-06",
+      "collectionId": "power-down",
+      "src": "/media/films/interstellar/cand/c_0101.jpg",
+      "film": "星际穿越",
+      "why": "高空俯视浪面与极小人影，俯压感强。"
+    },
+    {
+      "id": "down-07",
+      "collectionId": "power-down",
+      "src": "/media/black-mirror/bm-s03e02/cand/c_0050.jpg",
+      "film": "黑镜",
+      "why": "主观俯视脚与地毯，人被压成局部。"
+    },
+    {
+      "id": "ots-10",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/dark-knight/cand/c_0081.jpg",
+      "film": "黑暗骑士",
+      "why": "前景虚肩 + Gordon 正脸中近景。"
+    },
+    {
+      "id": "ots-11",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/joker/cand/c_0031.jpg",
+      "film": "小丑",
+      "why": "前景半身虚 + 对面女角完整脸。"
+    },
+    {
+      "id": "ots-12",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/joker/cand/c_0091.jpg",
+      "film": "小丑",
+      "why": "前景暗剪影后脑 + 母亲中景脸。"
+    },
+    {
+      "id": "pair-09",
+      "collectionId": "pair-frame",
+      "src": "/media/films/joker/cand/c_0091.jpg",
+      "film": "小丑",
+      "why": "拥抱双人同框，前景剪影与后景脸。"
+    },
+    {
+      "id": "back-09",
+      "collectionId": "back-figure",
+      "src": "/media/films/oppenheimer/cand/c_0121.jpg",
+      "film": "奥本海默",
+      "why": "小镇街道上完全背影奔跑远去。"
+    },
+    {
+      "id": "obj-07",
+      "collectionId": "object-detail",
+      "src": "/media/films/interstellar/cand/c_0161.jpg",
+      "film": "星际穿越",
+      "why": "宇航服袖与手套局部特写主导。"
+    },
+    {
+      "id": "obj-08",
+      "collectionId": "object-detail",
+      "src": "/media/black-mirror/bm-s03e02/cand/c_0050.jpg",
+      "film": "黑镜",
+      "why": "书本与脚部特写，物件局部叙事。"
+    },
+    {
+      "id": "sil-05",
+      "collectionId": "silhouette",
+      "src": "/media/films/joker/cand/c_0091.jpg",
+      "film": "小丑",
+      "why": "前景人物成黑剪影，外形先于五官。"
+    },
+    {
+      "id": "sil-06",
+      "collectionId": "silhouette",
+      "src": "/media/films/blade-runner-2049/cand/c_0141.jpg",
+      "film": "银翼杀手2049",
+      "why": "暖光下半剪影肩臂与侧脸轮廓。"
+    },
+    {
+      "id": "empty-07",
+      "collectionId": "empty-air",
+      "src": "/media/black-mirror/bm-s02e01/cand/c_0040.jpg",
+      "film": "黑镜",
+      "why": "右半画幅大片草原天空留白。"
+    },
+    {
+      "id": "empty-08",
+      "collectionId": "empty-air",
+      "src": "/media/films/oppenheimer/cand/c_0121.jpg",
+      "film": "奥本海默",
+      "why": "道路与沙漠天空空出体积，人背影小。"
+    },
+    {
+      "id": "far-11",
+      "collectionId": "far-world",
+      "src": "/media/films/oppenheimer/cand/c_0121.jpg",
+      "film": "奥本海默",
+      "why": "基地街道与远山吞没画幅，人是远点。"
+    },
+    {
+      "id": "far-12",
+      "collectionId": "far-world",
+      "src": "/media/films/interstellar/cand/c_0101.jpg",
+      "film": "星际穿越",
+      "why": "巨浪纹理压过渺小泳者，世界碾压。"
+    },
+    {
+      "id": "body-08",
+      "collectionId": "body-stance",
+      "src": "/media/films/oppenheimer/cand/c_0121.jpg",
+      "film": "奥本海默",
+      "why": "奔跑全身站位清晰，动作语言完整。"
+    },
+    {
+      "id": "talk-10",
+      "collectionId": "talk-mid",
+      "src": "/media/films/dark-knight/cand/c_0081.jpg",
+      "film": "黑暗骑士",
+      "why": "过肩中景谈话，胸上到头的对话距离。"
+    },
+    {
+      "id": "talk-11",
+      "collectionId": "talk-mid",
+      "src": "/media/films/joker/cand/c_0031.jpg",
+      "film": "小丑",
+      "why": "电梯中景对话距离，身体与脸都在。"
+    },
+    {
+      "id": "pair-10",
+      "collectionId": "pair-frame",
+      "src": "/media/black-mirror/bm-s03e06/cand/c_0100.jpg",
+      "film": "黑镜",
+      "why": "办公玻璃前双人同框，权重都清晰。"
+    },
+    {
+      "id": "pair-11",
+      "collectionId": "pair-frame",
+      "src": "/media/black-mirror/bm-s02e03/cand/c_0110.jpg",
+      "film": "黑镜",
+      "why": "访谈双人并排同框，政治辩论关系一眼读完。"
+    },
+    {
+      "id": "crowd-12",
+      "collectionId": "crowd-mass",
+      "src": "/media/black-mirror/bm-s03e06/cand/c_0100.jpg",
+      "film": "黑镜",
+      "why": "至少三人入画的群体压迫场面。"
+    },
+    {
+      "id": "face-26",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s04e06/cand/c_0120.jpg",
+      "film": "黑镜",
+      "why": "侧脸大面积特写，情绪写在轮廓上。"
+    },
+    {
+      "id": "face-27",
+      "collectionId": "face-close",
+      "src": "/media/black-mirror/bm-s03e04/cand/c_0090.jpg",
+      "film": "黑镜",
+      "why": "过肩对面脸特写，五官主导注意力。"
+    },
+    {
+      "id": "ots-13",
+      "collectionId": "over-shoulder",
+      "src": "/media/black-mirror/bm-s03e04/cand/c_0090.jpg",
+      "film": "黑镜",
+      "why": "前景后脑虚 + 对面完整脸的经典 OTS。"
+    },
+    {
+      "id": "ots-14",
+      "collectionId": "over-shoulder",
+      "src": "/media/black-mirror/bm-s03e06/cand/c_0150.jpg",
+      "film": "黑镜",
+      "why": "前景虚肩 + 中景另一人，对峙过肩。"
+    },
+    {
+      "id": "body-09",
+      "collectionId": "body-stance",
+      "src": "/media/black-mirror/bm-s04e04/cand/c_0080.jpg",
+      "film": "黑镜",
+      "why": "泳池边站姿完整，手势身体语言清晰。"
+    },
+    {
+      "id": "talk-12",
+      "collectionId": "talk-mid",
+      "src": "/media/black-mirror/bm-s02e03/cand/c_0110.jpg",
+      "film": "黑镜",
+      "why": "演播中景对话距离，手势与表情同框。"
+    },
+    {
+      "id": "talk-13",
+      "collectionId": "talk-mid",
+      "src": "/media/black-mirror/bm-s01e03/cand/c_0140.jpg",
+      "film": "黑镜",
+      "why": "玻璃房中景坐姿对话距离。"
+    },
+    {
+      "id": "empty-09",
+      "collectionId": "empty-air",
+      "src": "/media/black-mirror/bm-s04e02/cand/c_0100.jpg",
+      "film": "黑镜",
+      "why": "左侧空椅与墙面大块留白，人贴右侧。"
+    },
+    {
+      "id": "empty-10",
+      "collectionId": "empty-air",
+      "src": "/media/black-mirror/bm-s01e03/cand/c_0140.jpg",
+      "film": "黑镜",
+      "why": "左侧空椅与窗外风景形成负空间。"
+    },
+    {
+      "id": "frame-09",
+      "collectionId": "frame-box",
+      "src": "/media/black-mirror/bm-s01e03/cand/c_0140.jpg",
+      "film": "黑镜",
+      "why": "落地窗大框把人关进第二道建筑框。"
+    },
+    {
+      "id": "scr-11",
+      "collectionId": "screen-gaze",
+      "src": "/media/black-mirror/bm-s04e04/cand/c_0080.jpg",
+      "film": "黑镜",
+      "why": "墙上发光屏阵列成为背景监视界面。"
+    },
+    {
+      "id": "face-28",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/cand/c_0051.jpg",
+      "film": "小丑",
+      "why": "电话亭玻璃内妆面特写，绿发与白脸占满。"
+    },
+    {
+      "id": "face-29",
+      "collectionId": "face-close",
+      "src": "/media/films/joker/cand/c_0111.jpg",
+      "film": "小丑",
+      "why": "暖黄光下侧脸特写，轮廓线切断背景。"
+    },
+    {
+      "id": "face-30",
+      "collectionId": "face-close",
+      "src": "/media/films/interstellar/cand/c_0051.jpg",
+      "film": "星际穿越",
+      "why": "Cooper 近景面部，情绪写在五官。"
+    },
+    {
+      "id": "face-31",
+      "collectionId": "face-close",
+      "src": "/media/films/dark-knight/cand/c_0151.jpg",
+      "film": "黑暗骑士",
+      "why": "瓷砖前小丑脸特写，伤痕与妆清晰。"
+    },
+    {
+      "id": "face-32",
+      "collectionId": "face-close",
+      "src": "/media/films/blade-runner-2049/cand/c_0171.jpg",
+      "film": "银翼杀手2049",
+      "why": "橙色空间中 K 的中近景注视。"
+    },
+    {
+      "id": "obj-09",
+      "collectionId": "object-detail",
+      "src": "/media/films/joker/cand/c_0071.jpg",
+      "film": "小丑",
+      "why": "药片与药瓶桌面特写主导叙事。"
+    },
+    {
+      "id": "obj-10",
+      "collectionId": "object-detail",
+      "src": "/media/films/joker/cand/c_0151.jpg",
+      "film": "小丑",
+      "why": "报纸标题文字填满画幅，纸面即戏。"
+    },
+    {
+      "id": "obj-11",
+      "collectionId": "object-detail",
+      "src": "/media/films/blade-runner-2049/cand/c_0091.jpg",
+      "film": "银翼杀手2049",
+      "why": "指甲与微型工具极近特写。"
+    },
+    {
+      "id": "obj-12",
+      "collectionId": "object-detail",
+      "src": "/media/films/joker/cand/c_0191.jpg",
+      "film": "小丑",
+      "why": "禁烟标贴局部特写，物件主导。"
+    },
+    {
+      "id": "box-10",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/cand/c_0131.jpg",
+      "film": "小丑",
+      "why": "镜框形成第二道画框套住两人。"
+    },
+    {
+      "id": "ots-15",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/joker/cand/c_0131.jpg",
+      "film": "小丑",
+      "why": "前景背影 + 镜中脸的过肩/镜面变体。"
+    },
+    {
+      "id": "ots-16",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/interstellar/cand/c_0111.jpg",
+      "film": "星际穿越",
+      "why": "前景肩 + Brand 完整脸经典 OTS。"
+    },
+    {
+      "id": "ots-17",
+      "collectionId": "over-shoulder",
+      "src": "/media/films/blade-runner-2049/cand/c_0051.jpg",
+      "film": "银翼杀手2049",
+      "why": "前景腰身虚 + 对面坐姿 K。"
+    },
+    {
+      "id": "pair-12",
+      "collectionId": "pair-frame",
+      "src": "/media/films/joker/cand/c_0131.jpg",
+      "film": "小丑",
+      "why": "镜中双人同框，身份并置。"
+    },
+    {
+      "id": "sil-07",
+      "collectionId": "silhouette",
+      "src": "/media/films/dark-knight/cand/c_0111.jpg",
+      "film": "黑暗骑士",
+      "why": "逆光剪影双人，外形先于五官。"
+    },
+    {
+      "id": "sil-08",
+      "collectionId": "silhouette",
+      "src": "/media/films/dark-knight/cand/c_0051.jpg",
+      "film": "黑暗骑士",
+      "why": "暗部人形轮廓群过安检门。"
+    },
+    {
+      "id": "scr-12",
+      "collectionId": "screen-gaze",
+      "src": "/media/films/interstellar/cand/c_0191.jpg",
+      "film": "星际穿越",
+      "why": "仪表双屏代码界面占满画幅。"
+    },
+    {
+      "id": "body-11",
+      "collectionId": "body-stance",
+      "src": "/media/films/joker/cand/c_0171.jpg",
+      "film": "小丑",
+      "why": "沙发坐姿全身可读，持枪肢体语言。"
+    },
+    {
+      "id": "talk-14",
+      "collectionId": "talk-mid",
+      "src": "/media/films/blade-runner-2049/cand/c_0171.jpg",
+      "film": "银翼杀手2049",
+      "why": "吧台中景谈话距离，表情与手同框。"
+    },
+    {
+      "id": "empty-11",
+      "collectionId": "empty-air",
+      "src": "/media/films/joker/cand/c_0111.jpg",
+      "film": "小丑",
+      "why": "左侧大块暖黄虚空，脸贴右边。"
+    },
+    {
+      "id": "empty-12",
+      "collectionId": "empty-air",
+      "src": "/media/films/dark-knight/cand/c_0111.jpg",
+      "film": "黑暗骑士",
+      "why": "巨大几何空间负空间压过双人。"
+    },
+    {
+      "id": "far-13",
+      "collectionId": "far-world",
+      "src": "/media/films/dark-knight/cand/c_0111.jpg",
+      "film": "黑暗骑士",
+      "why": "地下大厅尺度吞没双人剪影。"
+    },
+    {
+      "id": "crowd-13",
+      "collectionId": "crowd-mass",
+      "src": "/media/films/dark-knight/cand/c_0051.jpg",
+      "film": "黑暗骑士",
+      "why": "安检口多人背影形成群势。"
+    },
+    {
+      "id": "up-10",
+      "collectionId": "power-up",
+      "src": "/media/films/blade-runner-2049/cand/c_0171.jpg",
+      "film": "银翼杀手2049",
+      "why": "微仰中景，主体高于视线线。"
+    },
+    {
+      "id": "down-08",
+      "collectionId": "power-down",
+      "src": "/media/films/blade-runner-2049/cand/c_0051.jpg",
+      "film": "银翼杀手2049",
+      "why": "略俯看坐地人，姿态被压低。"
+    },
+    {
+      "id": "box-11",
+      "collectionId": "frame-box",
+      "src": "/media/films/joker/cand/c_0051.jpg",
+      "film": "小丑",
+      "why": "电话亭玻璃框住妆面脸，第二道画框明确。"
+    },
+    {
+      "id": "pair-13",
+      "collectionId": "pair-frame",
+      "src": "/media/films/dark-knight/cand/c_0111.jpg",
+      "film": "黑暗骑士",
+      "why": "剪影双人并排同框，权重都清晰。"
+    },
+    {
+      "id": "back-10",
+      "collectionId": "back-figure",
+      "src": "/media/films/dark-knight/cand/c_0051.jpg",
+      "film": "黑暗骑士",
+      "why": "安检通道人群以背影为主，不给正脸。"
+    },
+    {
+      "id": "body-12",
+      "collectionId": "body-stance",
+      "src": "/media/films/blade-runner-2049/cand/c_0051.jpg",
+      "film": "银翼杀手2049",
+      "why": "坐地全身姿态清晰，肢体语言可读。"
+    },
+    {
+      "id": "talk-15",
+      "collectionId": "talk-mid",
+      "src": "/media/films/interstellar/cand/c_0111.jpg",
+      "film": "星际穿越",
+      "why": "过肩中景对话距离，表情与肩同在。"
+    }
+  ]
+}
